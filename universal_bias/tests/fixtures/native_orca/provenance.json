@@ -1,0 +1,9 @@
+{
+  "kind": "Unmodified real GRRM23 native ORCA intermediate captured by read-only SubAddExPot probe",
+  "capture_date": "2026-10-15",
+  "backend": "ORCA native GRRM23 interface, HF/STO-3G, neutral singlet HOOH",
+  "coordinate_unit_confirmed": "angstrom; CURRENT COORDINATE matches the input geometry",
+  "file": "frequency_hf_sto3g_hooh.rrm",
+  "sha256": "ebb6a4557be8bb5fce65a1167d87012c743f90a2e1eef1e525a116210e64cd75",
+  "energy_hartree": -148.763010384338
+}

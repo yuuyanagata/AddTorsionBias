@@ -1,0 +1,15 @@
+%link=orca
+# MIN
+
+0 1
+O 0.000000 0.000000 0.000000
+O 0.000000 0.000000 1.450000
+H 0.900000 0.000000 -0.300000
+H 0.000000 0.900000 1.750000
+Options
+OrcaProc=2
+NoFC
+MaxOPTITR=100
+AddTorsionBias
+Dihedral 3 1 2 4 K=20 Target=60 Mode=Cosine
+END

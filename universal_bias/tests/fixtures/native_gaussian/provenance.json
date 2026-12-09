@@ -1,0 +1,21 @@
+{
+  "kind": "Unmodified real GRRM23 native Gaussian intermediate files captured by a read-only SubAddExPot probe",
+  "capture_date": "2026-10-15",
+  "backend": "Gaussian 16 native GRRM23 interface, HF/STO-3G, neutral singlet HOOH",
+  "coordinate_unit_confirmed": "angstrom; CURRENT COORDINATE matches supplied 0.96 angstrom hydrogen offsets and 1.4 angstrom O-O separation",
+  "native_header_observation": "CALC=FREQUENCY carries E/G/H; CALC=FORCE carries E/G plus a full zero Hessian placeholder. The third hook argument was the opaque job base string in this single-process probe.",
+  "files": {
+    "frequency_hf_sto3g_hooh.rrm": {
+      "sha256": "bde91b91eee565042a29b526e68f53eaa234359966874fd8f1899762f9d50680",
+      "energy_hartree": -148.763010419511
+    },
+    "force_hf_sto3g_hooh_initial.rrm": {
+      "sha256": "13fd69b26ec7cfdaccefa9d8c3ab66e9de4b7d2cb78d945fd12d78827b718df6",
+      "energy_hartree": -148.763010419511
+    },
+    "force_hf_sto3g_hooh_next.rrm": {
+      "sha256": "542932e7ca326b7393a86cea0cfad5f05a7e9151eb8381ba2d0a8916ef04a9da",
+      "energy_hartree": -148.761643600979
+    }
+  }
+}

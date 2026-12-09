@@ -1,0 +1,5 @@
+! HF STO-3G TightSCF NoUseSym @job
+%maxcore 500
+* xyz 0 1
+@geometry
+*

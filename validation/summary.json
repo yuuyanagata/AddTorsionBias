@@ -1,0 +1,46 @@
+{
+  "version": "0.1.0rc3",
+  "total_tests": 105,
+  "suites": [
+    {
+      "arguments": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "universal_bias/tests"
+      ],
+      "tests": 59,
+      "passed": true
+    },
+    {
+      "arguments": [
+        "universal_bias/test_input_spec.py"
+      ],
+      "tests": 21,
+      "passed": true
+    },
+    {
+      "arguments": [
+        "module/test_torsion_modes.py"
+      ],
+      "tests": 8,
+      "passed": true
+    },
+    {
+      "arguments": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "interface",
+        "-p",
+        "test_*.py"
+      ],
+      "tests": 17,
+      "passed": true
+    }
+  ],
+  "example_preparation_passed": true,
+  "live_quantum_calculations": 0
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite AddTorsionBias when using this software."
+title: "AddTorsionBias for Torsional Steering in Transition-State Searches"
+type: software
+authors:
+  - family-names: Nagata
+    given-names: Yuuya
+version: 0.1.0rc3
+license: MIT
+abstract: "Conservative torsional energy, gradient, and Hessian contributions through the GRRM23 external-potential interface."
